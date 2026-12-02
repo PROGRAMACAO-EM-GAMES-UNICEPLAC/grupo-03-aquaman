@@ -1,0 +1,7 @@
+DEMONSTRACAO AO VIVO
+1. Abra index.html e inicie com ENTER.
+2. Mostre a fase normal, com arraias.
+3. Digite ATLANTIS: todas as arraias desaparecem; Kraken surge sozinho.
+4. Use seta para cima para atirar com o Tridente Lendário (15 segundos).
+5. Derrote Kraken (30 pontos de vida) e encoste no baú que aparece.
+6. Mostre a recompensa e o retorno à fase normal.
